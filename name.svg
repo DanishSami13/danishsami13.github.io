@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 111 14" fill="#fff9ef">
+ <title>Danish Sami</title>
+ <path fill-rule="evenodd" d="M0 0h7v1h2v2h1v8H9v2H7v1H0zM3 3v8h3v-1h1V4H6V3z"/>
+ <path id="a" fill-rule="evenodd" d="M13 4h7v1h1v9h-8v-1h-1V9h1V8h5V6h-5zm2 6v2h3v-2z"/>
+ <path d="M23 4h8v1h1v9h-3V7h-3v7h-3z"/>
+ <path id="i" d="M34 0h3v3h-3zm0 4h3v10h-3z"/>
+ <path d="M40 4h8v2h-6v2h5v1h1v4h-1v1h-8v-2h6v-2h-5V9h-1V5h1z"/>
+ <path d="M50 0h3v4h5v1h1v9h-3V7h-3v7h-3z"/>
+ <path d="M67 0h8v3h-7v2h1v1h4v1h2v5h-1v1h-1v1h-8v-3h7V9h-1V8h-4V7h-2V2h1V1h1z"/>
+ <use href="#a" x="65"/>
+ <path d="M88 4h6v1h1V4h5v1h1v9h-3V7h-2v7h-3V7h-2v7h-3z"/>
+ <use href="#i" x="69"/>
+ <path d="M108 11h3v3h-3z" fill="#ffac79"/>
+</svg>
